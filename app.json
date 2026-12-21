@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "SAMAKX STUDIO",
+    "slug": "samakx-studio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.samakxstudio.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#08070D",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
